@@ -1,0 +1,11 @@
+.runtime/
+.venv/
+node_modules/
+dist/
+.vercel/
+.env
+__pycache__/
+*.pyc
+studio/.env.local
+jobs/
+
